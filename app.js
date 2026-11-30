@@ -59,7 +59,19 @@ function renderDetail(product) {
         </div>
       </div>
     </main>
-    <footer class="site-footer"><a class="brand footer-brand" href="./"><span class="brand-mark">HC</span><span><strong>HanaCraft</strong><small>HANDCRAFT & ARTWOOD</small></span></a><div class="footer-bottom"><span>© ${new Date().getFullYear()} HanaCraft. All rights reserved.</span><a href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener">WhatsApp ↗</a><span>Made with care in Indonesia</span></div></footer>`;
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand-column">
+          <a class="brand footer-brand" href="./" aria-label="HanaCraft beranda"><span class="brand-mark">HC</span><span><strong>HanaCraft</strong><small>HANDCRAFT & ARTWOOD</small></span></a>
+          <p class="footer-tagline">Objects with meaning.<br>Spaces with stories.</p>
+          <div class="footer-address"><span class="footer-label">ALAMAT WORKSHOP</span><p>Jogonalan Kidul RT.04,<br>Tirtonirmolo, Kasihan,<br>Bantul, D.I. Yogyakarta.</p></div>
+        </div>
+        <div class="footer-column"><h3>Media Sosial</h3><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <span>↗</span></a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook <span>↗</span></a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok <span>↗</span></a><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube <span>↗</span></a></div>
+        <div class="footer-column"><h3>Kategori Produk</h3><a href="./#koleksi">Artwood</a><a href="./#koleksi">Home Decor</a><a href="./#koleksi">Handcraft</a><a href="./#koleksi">Semua Koleksi</a></div>
+        <div class="footer-column footer-contact"><h3>Hubungi Kami</h3><p>Ada yang ingin ditanyakan?<br>Kami siap membantu Anda.</p><a class="footer-wa" href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener">WhatsApp <span>↗</span></a></div>
+      </div>
+      <div class="footer-bottom"><span>© ${new Date().getFullYear()} HanaCraft. All rights reserved.</span><span>Made with care in Indonesia</span></div>
+    </footer>`;
   document.querySelectorAll(".thumb").forEach(btn => btn.addEventListener("click", () => {
     document.getElementById("detailMainImage").src = btn.dataset.image;
     document.querySelectorAll(".thumb").forEach(t => t.classList.remove("active"));
@@ -79,7 +91,7 @@ if (selectedProduct) {
     const btn = e.target.closest("[data-filter]");
     if (btn) setFilter(btn.dataset.filter);
   });
-  document.querySelectorAll(".dropdown-menu [data-filter]").forEach(link => link.addEventListener("click", () => setFilter(link.dataset.filter)));
+  document.querySelectorAll(".dropdown-menu [data-filter], .footer-column [data-filter]").forEach(link => link.addEventListener("click", () => setFilter(link.dataset.filter)));
   const toggle = document.getElementById("menuToggle");
   const nav = document.getElementById("mainNav");
   toggle?.addEventListener("click", () => {

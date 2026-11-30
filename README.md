@@ -51,3 +51,11 @@ Nomor tujuan saat ini sudah diatur ke `081334748004` (format link internasional 
 - Foto dan harga produk yang ada adalah konten contoh/demo. Ganti dengan foto, deskripsi, harga, dan spesifikasi produk asli sebelum website dipublikasikan.
 - Website ini memakai Google Fonts dan foto demo dari Unsplash, sehingga koneksi internet diperlukan untuk memuat font dan foto eksternal. Foto produk sebaiknya diunggah sendiri ke folder `images` agar Anda menguasai asetnya.
 - Setiap produk memiliki halaman detail melalui URL `?product=id-produk`. Tombol pesan membuat pesan WhatsApp otomatis dengan nama produk.
+
+
+## Footer & tautan media sosial
+Footer menampilkan logo HC, alamat workshop, kategori produk, WhatsApp, serta Instagram, Facebook, TikTok, dan YouTube. Tautan media sosial saat ini mengarah ke halaman utama masing-masing platform karena URL akun resmi HanaCraft belum diberikan. Ganti alamat `href` sosial di `index.html` dan `app.js` dengan tautan profil resmi HanaCraft sebelum dipublikasikan.
+
+
+### Footer dan media sosial
+Footer menampilkan ikon SVG untuk Instagram, Facebook, TikTok, dan YouTube. Tautan saat ini masih menuju halaman utama masing-masing platform; ganti URL pada bagian `Media Sosial` di `index.html` dengan tautan akun resmi HanaCraft.
