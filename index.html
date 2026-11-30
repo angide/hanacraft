@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8f2">
+  <meta name="description" content="Ruang Rupa — pilihan handcraft dan artwood yang dibuat dengan sentuhan artistik untuk memperindah ruang.">
+  <title>Ruang Rupa — Handcraft & Artwood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Karya pilihan, dibuat dengan rasa dan ketelitian <span>✦</span> Pesan langsung melalui WhatsApp</div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Ruang Rupa beranda">
+      <span class="brand-mark">rr</span>
+      <span><strong>ruang rupa</strong><small>HANDCRAFT & ARTWOOD</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="./">Beranda</a>
+      <div class="nav-dropdown">
+        <button class="nav-link dropdown-toggle" type="button">Koleksi <span>⌄</span></button>
+        <div class="dropdown-menu">
+          <a href="#koleksi" data-filter="all">Semua Produk</a>
+          <a href="#koleksi" data-filter="artwood">Artwood</a>
+          <a href="#koleksi" data-filter="home-decor">Home Decor</a>
+          <a href="#koleksi" data-filter="handcraft">Handcraft</a>
+        </div>
+      </div>
+      <a class="nav-link" href="#cerita">Cerita Kami</a>
+      <a class="nav-link" href="#galeri">Inspirasi</a>
+      <a class="nav-link" href="#kontak">Kontak</a>
+    </nav>
+    <a class="header-wa" href="https://wa.me/6281334748004" target="_blank" rel="noopener">Hubungi Kami <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> THE ART OF NATURAL LIVING</div>
+        <h1>Keindahan hadir<br>lewat <em>sentuhan</em><br>yang sederhana.</h1>
+        <p>Temukan karya handcraft dan artwood pilihan. Dibuat dengan karakter, kehangatan material alami, dan cerita di setiap detailnya.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#koleksi">Jelajahi Koleksi <span>↗</span></a>
+          <a class="text-link" href="#cerita">Kenali Ruang Rupa <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>MADE WITH CARE · DESIGNED TO LAST</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image main-image"></div>
+        <div class="hero-image detail-image"></div>
+        <div class="hero-stamp"><span>CRAFTED</span><b>with</b><span>SOUL ✳</span></div>
+        <div class="hero-caption">Natural textures, timeless pieces.</div>
+      </div>
+      <div class="hero-count"><b>01</b><span> / 03</span></div>
+    </section>
+
+    <section class="intro-strip">
+      <span>HANDMADE</span><i>✳</i><span>NATURAL MATERIALS</span><i>✳</i><span>TIMELESS DESIGN</span><i>✳</i><span>MADE TO BE LOVED</span>
+    </section>
+
+    <section class="section collection-section" id="koleksi">
+      <div class="section-heading">
+        <div><div class="eyebrow">CURATED FOR YOUR SPACE</div><h2>Koleksi <em>pilihan</em></h2></div>
+        <p>Setiap karya punya karakter. Pilih yang paling bercerita tentang ruang dan diri Anda.</p>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-chip selected" data-filter="all">Semua</button>
+        <button class="filter-chip" data-filter="artwood">Artwood</button>
+        <button class="filter-chip" data-filter="home-decor">Home Decor</button>
+        <button class="filter-chip" data-filter="handcraft">Handcraft</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="center-action"><a class="button button-outline" href="#koleksi">Lihat koleksi <span>↓</span></a></div>
+    </section>
+
+    <section class="story-section" id="cerita">
+      <div class="story-photo"></div>
+      <div class="story-copy">
+        <div class="eyebrow">A LITTLE STORY BEHIND EVERY PIECE</div>
+        <h2>Bukan sekadar benda.<br>Ini tentang <em>rasa.</em></h2>
+        <p>Ruang Rupa merayakan keindahan karya yang dibuat dengan tangan dan perhatian. Kami percaya tekstur alami, bentuk yang jujur, dan detail sederhana dapat menghadirkan suasana yang istimewa.</p>
+        <p>Dari artwood hingga handcraft, setiap pilihan kami hadir untuk menemani cerita di rumah Anda.</p>
+        <a class="text-link" href="#kontak">Mari berbincang dengan kami <span>→</span></a>
+        <div class="story-sign">ruang rupa <span>— objects with meaning</span></div>
+      </div>
+    </section>
+
+    <section class="section inspiration-section" id="galeri">
+      <div class="section-heading">
+        <div><div class="eyebrow">DETAILS THAT MAKE A DIFFERENCE</div><h2>Ruang untuk <em>inspirasi</em></h2></div>
+        <p>Sentuhan natural untuk sudut-sudut ruang yang lebih personal.</p>
+      </div>
+      <div class="inspiration-grid">
+        <div class="inspiration-card inspiration-tall"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85" alt="Interior natural dengan dekorasi hangat"><span>01 / WARM CORNERS</span></div>
+        <div class="inspiration-card"><img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=900&q=85" alt="Kerajinan keramik handmade"><span>02 / HANDMADE DETAILS</span></div>
+        <div class="inspiration-card"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Ruang dengan aksen kayu"><span>03 / NATURAL LIVING</span></div>
+      </div>
+    </section>
+
+    <section class="contact-banner" id="kontak">
+      <div class="contact-flower">✳</div>
+      <div><div class="eyebrow">LET'S CREATE SOMETHING MEANINGFUL</div><h2>Temukan karya yang<br><em>bercerita tentang Anda.</em></h2></div>
+      <a class="button button-light" href="https://wa.me/6281334748004?text=Halo%20Ruang%20Rupa%2C%20saya%20tertarik%20dengan%20produk%20Anda." target="_blank" rel="noopener">Konsultasi & Pesan <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="./"><span class="brand-mark">rr</span><span><strong>ruang rupa</strong><small>HANDCRAFT & ARTWOOD</small></span></a>
+    <p>Objects with meaning. Spaces with stories.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> Ruang Rupa. All rights reserved.</span><a href="https://wa.me/6281334748004" target="_blank" rel="noopener">WhatsApp ↗</a><span>Made with care in Indonesia</span></div>
+  </footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
