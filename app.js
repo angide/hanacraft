@@ -4,7 +4,7 @@ const filterRow = document.getElementById("filterRow");
 
 function rupiahText(value) { return value || "Hubungi kami"; }
 function waLink(product) {
-  const message = `Halo Ruang Rupa, saya tertarik dengan produk ${product.name}. Mohon info ketersediaan dan cara pemesanannya.`;
+  const message = `Halo HanaCraft, saya tertarik dengan produk ${product.name}. Mohon info ketersediaan dan cara pemesanannya.`;
   return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 function productCard(product) {
@@ -31,11 +31,11 @@ function setFilter(filter) {
   renderProducts(filter);
 }
 function renderDetail(product) {
-  document.title = `${product.name} — Ruang Rupa`;
+  document.title = `${product.name} — HanaCraft`;
   document.body.innerHTML = `
     <div class="announcement">Karya pilihan, dibuat dengan rasa dan ketelitian <span>✦</span> Pesan langsung melalui WhatsApp</div>
     <header class="site-header">
-      <a class="brand" href="./"><span class="brand-mark">rr</span><span><strong>ruang rupa</strong><small>HANDCRAFT & ARTWOOD</small></span></a>
+      <a class="brand" href="./"><span class="brand-mark">HC</span><span><strong>HanaCraft</strong><small>HANDCRAFT & ARTWOOD</small></span></a>
       <a class="header-wa" href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener">Hubungi Kami <span>↗</span></a>
     </header>
     <main class="detail-page">
@@ -46,7 +46,7 @@ function renderDetail(product) {
           ${(product.images && product.images.length > 1) ? `<div class="detail-thumbnails">${product.images.map((img,i) => `<button class="thumb ${i===0?'active':''}" data-image="${img}"><img src="${img}" alt="${product.name} tampilan ${i+1}"></button>`).join("")}</div>` : ""}
         </div>
         <div class="detail-info">
-          <div class="eyebrow">${product.categoryLabel} · RUANG RUPA COLLECTION</div>
+          <div class="eyebrow">${product.categoryLabel} · HANACRAFT COLLECTION</div>
           <h1>${product.name}</h1>
           <div class="detail-price">${rupiahText(product.price)}</div>
           <div class="detail-rule"></div>
@@ -59,7 +59,7 @@ function renderDetail(product) {
         </div>
       </div>
     </main>
-    <footer class="site-footer"><a class="brand footer-brand" href="./"><span class="brand-mark">rr</span><span><strong>ruang rupa</strong><small>HANDCRAFT & ARTWOOD</small></span></a><div class="footer-bottom"><span>© ${new Date().getFullYear()} Ruang Rupa. All rights reserved.</span><a href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener">WhatsApp ↗</a><span>Made with care in Indonesia</span></div></footer>`;
+    <footer class="site-footer"><a class="brand footer-brand" href="./"><span class="brand-mark">HC</span><span><strong>HanaCraft</strong><small>HANDCRAFT & ARTWOOD</small></span></a><div class="footer-bottom"><span>© ${new Date().getFullYear()} HanaCraft. All rights reserved.</span><a href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener">WhatsApp ↗</a><span>Made with care in Indonesia</span></div></footer>`;
   document.querySelectorAll(".thumb").forEach(btn => btn.addEventListener("click", () => {
     document.getElementById("detailMainImage").src = btn.dataset.image;
     document.querySelectorAll(".thumb").forEach(t => t.classList.remove("active"));
@@ -72,7 +72,7 @@ const selectedProduct = params.get("product");
 if (selectedProduct) {
   const product = PRODUCTS.find(p => p.id === selectedProduct);
   if (product) renderDetail(product);
-  else { document.title = "Produk tidak ditemukan — Ruang Rupa"; document.body.innerHTML = `<main class="not-found"><h1>Produk tidak ditemukan</h1><a class="button button-dark" href="./">Kembali ke beranda</a></main>`; }
+  else { document.title = "Produk tidak ditemukan — HanaCraft"; document.body.innerHTML = `<main class="not-found"><h1>Produk tidak ditemukan</h1><a class="button button-dark" href="./">Kembali ke beranda</a></main>`; }
 } else {
   renderProducts();
   filterRow?.addEventListener("click", e => {
