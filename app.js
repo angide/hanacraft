@@ -1,10 +1,10 @@
-const WA_NUMBER = "6281334748004";
+const WA_NUMBER = "6285725692509";
 const grid = document.getElementById("productGrid");
 const filterRow = document.getElementById("filterRow");
 
 function rupiahText(value) { return value || "Hubungi kami"; }
 function waLink(product) {
-  const message = `Halo HanaCraft, saya tertarik dengan produk ${product.name}. Mohon info ketersediaan dan cara pemesanannya.`;
+  const message = `Halo Surodjo Woodcraft, saya tertarik dengan produk ${product.name}. Mohon info ketersediaan dan cara pemesanannya.`;
   return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 function productCard(product) {
@@ -31,11 +31,11 @@ function setFilter(filter) {
   renderProducts(filter);
 }
 function renderDetail(product) {
-  document.title = `${product.name} — HanaCraft`;
+  document.title = `${product.name} — Surodjo Woodcraft`;
   document.body.innerHTML = `
-    <div class="announcement">Karya pilihan, dibuat dengan rasa dan ketelitian <span>✦</span> Pesan langsung melalui WhatsApp</div>
+    <div class="announcement">THE PURE HANDMADE OF CRAFTERS <span>✦</span> AUTHENTIC WOODEN CRAFTS & NATURAL FIBERS</div>
     <header class="site-header">
-      <a class="brand" href="./"><span class="brand-mark">HC</span><span><strong>HanaCraft</strong><small>HANDCRAFT & ARTWOOD</small></span></a>
+      <a class="brand" href="./"><img class="brand-logo" src="images/surodjo-logo.webp" alt="Logo Surodjo Woodcraft"><span><strong>Surodjo Woodcraft</strong><small>THE PURE HANDMADE OF CRAFTERS</small></span></a>
       <a class="header-wa" href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener">Hubungi Kami <span>↗</span></a>
     </header>
     <main class="detail-page">
@@ -46,7 +46,7 @@ function renderDetail(product) {
           ${(product.images && product.images.length > 1) ? `<div class="detail-thumbnails">${product.images.map((img,i) => `<button class="thumb ${i===0?'active':''}" data-image="${img}"><img src="${img}" alt="${product.name} tampilan ${i+1}"></button>`).join("")}</div>` : ""}
         </div>
         <div class="detail-info">
-          <div class="eyebrow">${product.categoryLabel} · HANACRAFT COLLECTION</div>
+          <div class="eyebrow">${product.categoryLabel} · SURODJO WOODCRAFT COLLECTION</div>
           <h1>${product.name}</h1>
           <div class="detail-price">${rupiahText(product.price)}</div>
           <div class="detail-rule"></div>
@@ -62,15 +62,15 @@ function renderDetail(product) {
     <footer class="site-footer">
       <div class="footer-main">
         <div class="footer-brand-column">
-          <a class="brand footer-brand" href="./" aria-label="HanaCraft beranda"><span class="brand-mark">HC</span><span><strong>HanaCraft</strong><small>HANDCRAFT & ARTWOOD</small></span></a>
-          <p class="footer-tagline">Objects with meaning.<br>Spaces with stories.</p>
-          <div class="footer-address"><span class="footer-label">ALAMAT WORKSHOP</span><p>Jogonalan Kidul RT.04,<br>Tirtonirmolo, Kasihan,<br>Bantul, D.I. Yogyakarta.</p></div>
+          <a class="brand footer-brand" href="./" aria-label="Surodjo Woodcraft beranda"><img class="brand-logo" src="images/surodjo-logo.webp" alt="Logo Surodjo Woodcraft"><span><strong>Surodjo Woodcraft</strong><small>THE PURE HANDMADE OF CRAFTERS</small></span></a>
+          <p class="footer-tagline">The pure handmade of crafters.<br>Crafted with dedication by local artisans.</p>
+          <div class="footer-address"><span class="footer-label">SHOWROOM</span><p>JL. Letnan Jenderal S Parman No 37,<br>Patangpuluhan, Wirobrajan,<br>Yogyakarta, Indonesia, 55251.</p><span class="footer-label address-subtitle">HOMEBASE</span><p>Jogonalan Kidul RT 04, Tirtonirmolo,<br>Kasihan, Bantul, Yogyakarta,<br>Indonesia, 55181.</p></div>
         </div>
-        <div class="footer-column"><h3>Media Sosial</h3><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <span>↗</span></a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook <span>↗</span></a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok <span>↗</span></a><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube <span>↗</span></a></div>
+        <div class="footer-column"><h3>Media Sosial</h3><a href="https://www.instagram.com/kerajinankayusurodjo/" target="_blank" rel="noopener">Instagram @kerajinankayusurodjo ↗</a><a href="mailto:kerajinan.surodjo@gmail.com">kerajinan.surodjo@gmail.com</a></div>
         <div class="footer-column"><h3>Kategori Produk</h3><a href="./#koleksi">Artwood</a><a href="./#koleksi">Home Decor</a><a href="./#koleksi">Handcraft</a><a href="./#koleksi">Semua Koleksi</a></div>
         <div class="footer-column footer-contact"><h3>Hubungi Kami</h3><p>Ada yang ingin ditanyakan?<br>Kami siap membantu Anda.</p><a class="footer-wa" href="https://wa.me/${WA_NUMBER}" target="_blank" rel="noopener">WhatsApp <span>↗</span></a></div>
       </div>
-      <div class="footer-bottom"><span>© ${new Date().getFullYear()} HanaCraft. All rights reserved.</span><span>Made with care in Indonesia</span></div>
+      <div class="footer-bottom"><span>© ${new Date().getFullYear()} Surodjo Woodcraft. All rights reserved.</span><span>Made with care in Indonesia</span></div>
     </footer>`;
   document.querySelectorAll(".thumb").forEach(btn => btn.addEventListener("click", () => {
     document.getElementById("detailMainImage").src = btn.dataset.image;
@@ -84,7 +84,7 @@ const selectedProduct = params.get("product");
 if (selectedProduct) {
   const product = PRODUCTS.find(p => p.id === selectedProduct);
   if (product) renderDetail(product);
-  else { document.title = "Produk tidak ditemukan — HanaCraft"; document.body.innerHTML = `<main class="not-found"><h1>Produk tidak ditemukan</h1><a class="button button-dark" href="./">Kembali ke beranda</a></main>`; }
+  else { document.title = "Produk tidak ditemukan — Surodjo Woodcraft"; document.body.innerHTML = `<main class="not-found"><h1>Produk tidak ditemukan</h1><a class="button button-dark" href="./">Kembali ke beranda</a></main>`; }
 } else {
   renderProducts();
   filterRow?.addEventListener("click", e => {

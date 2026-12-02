@@ -1,61 +1,49 @@
-# HANACRAFT — Handcraft & Artwood
+# SURODJO WOODCRAFT — The pure handmade of crafters
 
-Website katalog toko online statis, siap digunakan di GitHub Pages. Tidak membutuhkan database, framework, atau build process.
+Website katalog kerajinan kayu dan serat alami, siap dipublikasikan melalui GitHub Pages. Website statis, tidak membutuhkan database, framework, atau proses build.
 
 ## Isi folder
 - `index.html` — halaman utama.
-- `styles.css` — desain, warna, dan responsive layout.
+- `styles.css` — desain dan responsive layout.
 - `app.js` — navigasi, filter kategori, halaman detail, dan WhatsApp.
-- `products.js` — katalog produk yang paling sering Anda update.
+- `products.js` — katalog produk.
+- `images/surodjo-logo.webp` — logo resmi Surodjo Woodcraft.
 
-## Cara memasang ke GitHub Pages
-1. Buat repository baru di GitHub, misalnya `hanacraft`.
-2. Upload semua file di folder ini (`index.html`, `styles.css`, `app.js`, `products.js`, `README.md`) ke root repository.
+## Cara upload ke GitHub Pages
+1. Buat repository baru di GitHub, misalnya `surodjo-woodcraft`.
+2. Ekstrak ZIP ini, lalu upload seluruh isi folder `HanaCraft` ke root repository (pastikan `index.html` berada langsung di root).
 3. Buka **Settings → Pages**.
-4. Pada bagian **Build and deployment**, pilih **Deploy from a branch**.
+4. Pada **Build and deployment**, pilih **Deploy from a branch**.
 5. Pilih branch `main` dan folder `/ (root)`, lalu klik **Save**.
-6. Tunggu proses publish. Website akan tersedia di alamat `https://USERNAME.github.io/hanacraft/`.
-   - Jika nama repository adalah `USERNAME.github.io`, alamatnya menjadi `https://USERNAME.github.io/`.
+6. Tunggu proses publish. Website akan tersedia di `https://USERNAME.github.io/surodjo-woodcraft/`.
 
-## Cara menambah / mengubah produk
-Edit file `products.js`. Setiap produk memiliki struktur seperti ini:
+## Mengubah katalog produk
+Edit file `products.js`. Contoh struktur produk:
 
 ```js
 {
-  id: "nama-produk-baru", // wajib unik, gunakan huruf kecil dan tanda minus
+  id: "nama-produk",
   name: "Nama Produk",
   category: "artwood", // artwood | home-decor | handcraft
   categoryLabel: "Artwood",
   price: "Rp 350.000",
-  badge: "New", // boleh dikosongkan: ""
-  image: "images/foto-produk.jpg", // foto utama untuk kartu produk
-  images: ["images/foto-produk.jpg", "images/foto-produk-detail.jpg"],
-  short: "Ringkasan singkat produk.",
-  description: "Penjelasan lengkap produk.",
-  specs: ["Material: Kayu", "Ukuran: 20 x 30 cm", "Finishing: Natural"]
+  badge: "New",
+  image: "images/foto-produk.jpg",
+  images: ["images/foto-produk.jpg"],
+  short: "Ringkasan produk.",
+  description: "Deskripsi lengkap produk.",
+  specs: ["Material: Kayu", "Finishing: Natural"]
 }
 ```
 
-### Tips foto produk
-- Buat folder `images` di repository.
-- Upload foto produk ke folder tersebut.
-- Gunakan path relatif, misalnya `images/nama-produk.jpg`.
-- Foto landscape atau portrait tetap ditampilkan proporsional; foto utama detail memakai `object-fit: contain` agar tidak terpotong.
-- Rekomendasi: foto produk minimal 1200 px pada sisi terpanjang, format JPG/WebP, ukuran file dikompres agar website cepat dibuka.
+Upload foto produk ke folder `images`, lalu masukkan path relatifnya ke `products.js`.
 
-## Pengaturan WhatsApp
-Nomor tujuan saat ini sudah diatur ke `081334748004` (format link internasional `6281334748004`). Jika ingin mengganti nomor, ubah konstanta `WA_NUMBER` di `app.js` dan tautan WhatsApp di `index.html`.
+## Kontak yang digunakan
+- WhatsApp: `+62 857-2569-2509` (seluruh tombol pemesanan menggunakan nomor ini).
+- Instagram: `@kerajinankayusurodjo` — https://www.instagram.com/kerajinankayusurodjo/
+- Email: `kerajinan.surodjo@gmail.com`
+- Showroom: JL. Letnan Jenderal S Parman No 37, Patangpuluhan, Wirobrajan, Yogyakarta, Indonesia, 55251.
+- Homebase: Jogonalan Kidul RT 04, Tirtonirmolo, Kasihan, Bantul, Yogyakarta, Indonesia, 55181.
 
-## Catatan sebelum publikasi
-- Nama brand website adalah **HanaCraft** dengan monogram logo **HC**.
-- Foto dan harga produk yang ada adalah konten contoh/demo. Ganti dengan foto, deskripsi, harga, dan spesifikasi produk asli sebelum website dipublikasikan.
-- Website ini memakai Google Fonts dan foto demo dari Unsplash, sehingga koneksi internet diperlukan untuk memuat font dan foto eksternal. Foto produk sebaiknya diunggah sendiri ke folder `images` agar Anda menguasai asetnya.
-- Setiap produk memiliki halaman detail melalui URL `?product=id-produk`. Tombol pesan membuat pesan WhatsApp otomatis dengan nama produk.
-
-
-## Footer & tautan media sosial
-Footer menampilkan logo HC, alamat workshop, kategori produk, WhatsApp, serta Instagram, Facebook, TikTok, dan YouTube. Tautan media sosial saat ini mengarah ke halaman utama masing-masing platform karena URL akun resmi HanaCraft belum diberikan. Ganti alamat `href` sosial di `index.html` dan `app.js` dengan tautan profil resmi HanaCraft sebelum dipublikasikan.
-
-
-### Footer dan media sosial
-Footer menampilkan ikon SVG untuk Instagram, Facebook, TikTok, dan YouTube. Tautan saat ini masih menuju halaman utama masing-masing platform; ganti URL pada bagian `Media Sosial` di `index.html` dengan tautan akun resmi HanaCraft.
+## Catatan
+Foto produk pada `products.js` merupakan data katalog yang sudah ada dari versi sebelumnya. Periksa dan ganti foto, harga, deskripsi, serta spesifikasi sesuai produk aktual sebelum website dipublikasikan.
